@@ -1,0 +1,6 @@
+<engine:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:engine="UnityEngine.UIElements" xmlns:editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/MainMenuStyle.uss?fileID=7433441132597879392&amp;guid=429a0ef81d6f292488ac21aedb4caa2f&amp;type=3#MainMenuStyle" />
+    <engine:VisualElement name="Container" style="flex-grow: 1;">
+        <engine:Label text="0" enable-rich-text="true" name="ScoreLabel" class="label header" style="top: 1%; right: 2%; align-self: flex-end; position: absolute; font-size: 40px;" />
+    </engine:VisualElement>
+</engine:UXML>
